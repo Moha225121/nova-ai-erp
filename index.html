@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نوفا للأعمال | نظام تشغيل الأعمال بالذكاء الاصطناعي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-row">
+        <button class="icon-button sidebar-toggle" id="sidebarToggle" aria-label="طي القائمة">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="brand-mark">ن</div>
+        <div class="brand-copy">
+          <strong>نوفا للأعمال</strong>
+          <span>نظام تشغيل الأعمال الذكي</span>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="navList" aria-label="التنقل الرئيسي">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span><span>لوحة القيادة</span><small>ملخص الأعمال</small></button>
+        <button class="nav-item" data-page="assistant"><span class="nav-icon">ذك</span><span>المساعد الذكي</span><small>قائد الأعمال</small></button>
+        <button class="nav-item" data-page="sales"><span class="nav-icon">₪</span><span>المبيعات</span><small>الفواتير والإيرادات</small></button>
+        <button class="nav-item" data-page="purchases"><span class="nav-icon">↧</span><span>المشتريات</span><small>التوريد والطلبات</small></button>
+        <button class="nav-item" data-page="inventory"><span class="nav-icon">▦</span><span>المخزون</span><small>التنبؤ والتوفر</small></button>
+        <button class="nav-item" data-page="finance"><span class="nav-icon">◌</span><span>المالية</span><small>النقد والربح</small></button>
+        <button class="nav-item" data-page="customers"><span class="nav-icon">◎</span><span>العملاء</span><small>القيمة والمخاطر</small></button>
+        <button class="nav-item" data-page="suppliers"><span class="nav-icon">◇</span><span>الموردون</span><small>الأسعار والثقة</small></button>
+        <button class="nav-item" data-page="employees"><span class="nav-icon">♙</span><span>الموظفون</span><small>الأداء والإنتاجية</small></button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">▤</span><span>التقارير</span><small>تقارير بالذكاء</small></button>
+        <button class="nav-item" data-page="analytics"><span class="nav-icon">⌁</span><span>التحليلات</span><small>قرارات وتوقعات</small></button>
+        <button class="nav-item" data-page="automation"><span class="nav-icon">⚙</span><span>الأتمتة</span><small>عمليات تلقائية</small></button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">◉</span><span>الإعدادات</span><small>تحكم النظام</small></button>
+      </nav>
+
+      <div class="sidebar-card">
+        <div class="pulse-dot"></div>
+        <span>رئيس الأعمال الذكي نشط</span>
+        <strong>4 قرارات مقترحة الآن</strong>
+        <button class="soft-button" data-action="open-command">افتح مركز الأوامر</button>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="title-block">
+          <span class="eyebrow" id="pageKicker">نظام تشغيل الأعمال بالذكاء الاصطناعي</span>
+          <h1 id="pageTitle">لوحة قيادة الأعمال الذكية</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="live-pill"><span class="pulse-dot"></span><span id="liveClock">--:--</span></div>
+          <button class="icon-button" id="themeToggle" aria-label="تبديل الوضع">☾</button>
+          <button class="icon-button notification-trigger" id="notificationButton" aria-label="الإشعارات">
+            ◈ <span id="notificationCount">6</span>
+          </button>
+          <button class="primary-button" data-action="open-command">الأوامر</button>
+        </div>
+      </header>
+
+      <section class="ai-command-strip">
+        <div class="ai-core">
+          <div class="ai-orb"><span></span></div>
+          <div>
+            <span class="eyebrow">رئيس الأعمال الذكي</span>
+            <h2>اسأل، حلل، ونفذ العمليات من واجهة واحدة</h2>
+            <p id="proactiveInsight">لاحظت أن مبيعات الطابعات ارتفعت 24% هذا الأسبوع. أوصي بطلب 120 وحدة قبل نهاية اليوم.</p>
+          </div>
+        </div>
+        <div class="command-input">
+          <button class="icon-button" id="voiceButton" aria-label="أمر صوتي">◍</button>
+          <input id="globalAiInput" type="text" placeholder="اكتب أمرا مثل: أنشئ أمر شراء للمنتجات منخفضة المخزون" autocomplete="off" />
+          <button class="primary-button" id="globalAskButton">نفذ بالذكاء</button>
+        </div>
+      </section>
+
+      <section class="page active-page" id="dashboard">
+        <div class="metrics-grid" id="metricsGrid"></div>
+        <div class="content-grid dashboard-grid">
+          <article class="panel chart-panel">
+            <div class="panel-head">
+              <div><span class="eyebrow">ذكاء الإيرادات المباشر</span><h3>اتجاه المبيعات والربح</h3></div>
+              <div class="segmented" data-chart-switch>
+                <button class="active" data-series="sales">مبيعات</button>
+                <button data-series="profit">ربح</button>
+                <button data-series="expenses">مصروفات</button>
+              </div>
+            </div>
+            <div class="chart-bars" id="salesTrendChart"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <div><span class="eyebrow">رؤى الذكاء الاصطناعي</span><h3>قرارات مقترحة</h3></div>
+              <button class="soft-button" data-page-link="assistant">اسأل عن السبب</button>
+            </div>
+            <div class="insight-list" id="dashboardInsights"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><span class="eyebrow">رادار المخاطر</span><h3>تنبيهات ذكية</h3></div><button class="soft-button" id="showAllNotifications">عرض الكل</button></div>
+            <div class="notification-list compact" id="notificationPreview"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><span class="eyebrow">نهاية الشهر</span><h3>توقع نهاية الشهر</h3></div></div>
+            <div class="forecast-stack">
+              <div><span>الإيرادات المتوقعة</span><strong id="forecastRevenue">0 د.ل</strong><em>ثقة 91%</em></div>
+              <div><span>الربح المتوقع</span><strong id="forecastProfit">0 د.ل</strong><em>ثقة 87%</em></div>
+              <div><span>مخاطر المخزون</span><strong>متوسطة</strong><em>7 منتجات حرجة</em></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="assistant">
+        <div class="assistant-layout">
+          <aside class="conversation-history panel">
+            <div class="panel-head"><h3>المحادثات</h3><button class="soft-button" id="newChatButton">جديدة</button></div>
+            <div id="conversationList"></div>
+          </aside>
+          <article class="chat-panel panel">
+            <div class="chat-header">
+              <div class="avatar ai-avatar">ذك</div>
+              <div><h3>رئيس الأعمال الذكي</h3><p>يحلل المبيعات، النقد، المخزون، العملاء، والمخاطر لحظة بلحظة</p></div>
+              <button class="soft-button" id="uploadInvoiceButton">رفع فاتورة للقراءة الذكية</button>
+            </div>
+            <div class="suggested-prompts" id="suggestedPrompts"></div>
+            <div class="chat-feed" id="chatFeed"></div>
+            <div class="chat-composer">
+              <button class="icon-button" id="assistantVoice">◍</button>
+              <input id="assistantInput" type="text" placeholder="اسأل عن المبيعات، الربح، الديون، أو اطلب تنفيذ عملية..." />
+              <button class="primary-button" id="assistantSend">إرسال</button>
+            </div>
+          </article>
+          <aside class="quick-actions panel">
+            <div class="panel-head"><h3>إجراءات سريعة</h3></div>
+            <button data-quick="po">إنشاء أمر شراء</button>
+            <button data-quick="unpaid">عرض الفواتير غير المدفوعة</button>
+            <button data-quick="discount">تحقق من الخصومات</button>
+            <button data-quick="report">تقرير يومي</button>
+            <div class="ocr-card" id="ocrCard">
+              <span>محاكاة قراءة الفواتير</span>
+              <strong>جاهز لاستخراج فاتورة مورد</strong>
+              <div class="progress-line"><span></span></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page" id="sales">
+        <div class="sales-layout">
+          <article class="panel invoice-builder">
+            <div class="panel-head">
+              <div><span class="eyebrow">فوترة تفاعلية</span><h3>فاتورة بيع ذكية</h3></div>
+              <button class="soft-button" id="addInvoiceProduct">إضافة منتج</button>
+            </div>
+            <div class="form-grid">
+              <label>العميل<select id="invoiceCustomer"></select></label>
+              <label>نوع الدفع<select id="paymentType"><option>نقدي</option><option>بطاقة</option><option>آجل</option><option>تحويل مصرفي</option></select></label>
+              <label>خصم %<input id="discountInput" type="number" min="0" max="30" value="3"></label>
+              <label>ضريبة %<input id="taxInput" type="number" min="0" max="20" value="15"></label>
+            </div>
+            <div class="invoice-lines" id="invoiceLines"></div>
+            <div class="invoice-actions">
+              <button class="ghost-button" id="printInvoice">معاينة للطباعة</button>
+              <button class="primary-button" id="completeSale">إكمال البيع</button>
+            </div>
+          </article>
+          <article class="panel invoice-preview">
+            <div class="invoice-paper" id="invoicePreview"></div>
+          </article>
+        </div>
+        <div class="panel table-panel">
+          <div class="panel-head"><div><span class="eyebrow">الفواتير الحديثة</span><h3>آخر الفواتير</h3></div><input class="table-search" id="salesSearch" placeholder="بحث فوري..."></div>
+          <div class="table-wrap"><table><thead><tr><th>الرقم</th><th>العميل</th><th>القيمة</th><th>الدفع</th><th>الحالة</th></tr></thead><tbody id="salesTable"></tbody></table></div>
+        </div>
+      </section>
+
+      <section class="page" id="purchases">
+        <div class="content-grid two-col">
+          <article class="panel">
+            <div class="panel-head"><div><span class="eyebrow">تخطيط شراء ذكي</span><h3>أوامر شراء مقترحة</h3></div><button class="primary-button" id="createSmartPO">إنشاء ذكي</button></div>
+            <div class="po-list" id="purchaseOrders"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><span class="eyebrow">مراقبة أسعار الموردين</span><h3>تغير أسعار الموردين</h3></div></div>
+            <div class="supplier-watch" id="supplierWatch"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="inventory">
+        <article class="panel table-panel">
+          <div class="panel-head">
+            <div><span class="eyebrow">المخزون التنبؤي</span><h3>المخزون الذكي</h3></div>
+            <div class="filter-row"><input id="inventorySearch" class="table-search" placeholder="ابحث بالاسم أو رمز المنتج"><select id="stockFilter"><option value="all">كل الحالات</option><option value="low">منخفض</option><option value="healthy">سليم</option><option value="over">زائد</option></select></div>
+          </div>
+          <div class="table-wrap"><table><thead><tr><th>المنتج</th><th>الباركود</th><th>رمز المنتج</th><th>المخزون</th><th>محجوز</th><th>قادم</th><th>متوسط التكلفة</th><th>سعر البيع</th><th>الحالة</th></tr></thead><tbody id="inventoryTable"></tbody></table></div>
+        </article>
+      </section>
+
+      <section class="page" id="finance">
+        <div class="finance-toolbar panel">
+          <span>الفترة</span>
+          <div class="segmented" id="financeFilters"><button class="active" data-period="month">هذا الشهر</button><button data-period="quarter">الربع</button><button data-period="year">السنة</button></div>
+        </div>
+        <div class="content-grid finance-grid">
+          <article class="panel"><div class="panel-head"><h3>التدفق النقدي</h3><strong id="cashFlowTotal"></strong></div><div class="line-chart" id="cashFlowChart"></div></article>
+          <article class="panel"><div class="panel-head"><h3>قائمة الدخل</h3><strong id="incomeTotal"></strong></div><div class="statement-list" id="incomeStatement"></div></article>
+          <article class="panel"><div class="panel-head"><h3>الذمم المدينة والدائنة</h3></div><div class="donut-wrap"><div class="donut" id="arapDonut"></div><div><strong id="arValue"></strong><span>مستحقات العملاء</span><strong id="apValue"></strong><span>مستحقات الموردين</span></div></div></article>
+          <article class="panel"><div class="panel-head"><h3>تقدم الميزانية</h3></div><div class="budget-list" id="budgetProgress"></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="customers">
+        <div class="customers-layout">
+          <article class="panel customer-list-panel">
+            <div class="panel-head"><h3>العملاء</h3><input id="customerSearch" class="table-search" placeholder="بحث..."></div>
+            <div id="customerList"></div>
+          </article>
+          <article class="panel customer-profile" id="customerProfile"></article>
+        </div>
+      </section>
+
+      <section class="page" id="suppliers">
+        <div class="content-grid two-col" id="supplierCards"></div>
+      </section>
+
+      <section class="page" id="employees">
+        <div class="content-grid employees-grid" id="employeeCards"></div>
+      </section>
+
+      <section class="page" id="reports">
+        <article class="panel report-studio">
+          <div class="report-control">
+            <span class="eyebrow">استوديو التقارير الذكية</span>
+            <h3>أنشئ تقريرا كما تطلبه من محلل أعمال</h3>
+            <textarea id="reportPrompt">أنشئ تقرير مبيعات حسب المدينة خلال آخر 3 أشهر مع توصيات لتحسين الربح.</textarea>
+            <button class="primary-button" id="generateReport">إنشاء التقرير</button>
+          </div>
+          <div class="report-preview" id="reportPreview">
+            <div class="report-empty">سيظهر التقرير الذكي هنا مع تحليل وتوصيات قابلة للتنفيذ.</div>
+          </div>
+        </article>
+      </section>
+
+      <section class="page" id="analytics">
+        <div class="content-grid analytics-grid">
+          <article class="panel"><div class="panel-head"><div><span class="eyebrow">الطلب التنبؤي</span><h3>الطلب المتوقع</h3></div></div><div class="heatmap" id="demandHeatmap"></div></article>
+          <article class="panel"><div class="panel-head"><div><span class="eyebrow">محركات الربحية</span><h3>محركات الربح</h3></div></div><div class="driver-list" id="profitDrivers"></div></article>
+          <article class="panel wide"><div class="panel-head"><div><span class="eyebrow">محاكاة ماذا لو</span><h3>محاكاة قرار سريع</h3></div><button class="soft-button" id="runSimulation">تشغيل المحاكاة</button></div><div class="simulation-output" id="simulationOutput"></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="automation">
+        <div class="automation-grid" id="automationGrid"></div>
+      </section>
+
+      <section class="page" id="settings">
+        <div class="settings-grid">
+          <article class="panel"><h3>هوية الشركة</h3><div class="settings-list"><label>اسم الشركة<input value="شركة المدار للتوزيع"></label><label>العملة<input value="دينار ليبي"></label><label>اللغة<select><option>العربية من اليمين لليسار</option><option>الإنجليزية من اليسار لليمين</option></select></label></div></article>
+          <article class="panel"><h3>تكاملات ذكية</h3><div class="integration-list"><button class="connected">واتساب للأعمال</button><button class="connected">تغذية الحساب البنكي</button><button>أجهزة نقاط البيع</button><button>واجهة مصلحة الضرائب</button></div></article>
+          <article class="panel"><h3>الصلاحيات</h3><div class="role-list" id="roleList"></div></article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <button class="fab" id="fab" aria-label="مساعد عائم">ذك</button>
+
+  <aside class="notification-center" id="notificationCenter" aria-hidden="true">
+    <div class="panel-head"><div><span class="eyebrow">مركز التنبيهات الذكي</span><h3>مركز التنبيهات</h3></div><button class="icon-button" id="closeNotifications">×</button></div>
+    <div class="notification-list" id="notificationList"></div>
+  </aside>
+
+  <aside class="product-drawer" id="productDrawer" aria-hidden="true">
+    <button class="icon-button close-drawer" id="closeDrawer">×</button>
+    <div id="productDrawerContent"></div>
+  </aside>
+
+  <div class="modal-layer" id="modalLayer" aria-hidden="true">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <div class="command-palette" id="commandPalette" aria-hidden="true">
+    <div class="command-box">
+      <input id="commandSearch" placeholder="ابحث أو نفذ أمرا..." />
+      <div id="commandResults"></div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
